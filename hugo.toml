@@ -1,0 +1,85 @@
+baseURL = "https://blog.idlesync.in/"
+languageCode = "en-us"
+title = "IdleSync Blog"
+theme = "PaperMod"
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  author = "IdleSync"
+  description = "Automation tips, workflow tutorials, and n8n guides for businesses. By IdleSync."
+  defaultTheme = "dark"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  comments = false
+
+  [params.homeInfoParams]
+    Title = "IdleSync Blog"
+    Content = "Automation tips, n8n tutorials, and workflow guides for businesses that want to stop doing things manually."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/Lazy-Coder-03"
+
+  [[params.socialIcons]]
+    name = "twitter"
+    url = "https://twitter.com/idlesync"
+
+  [[params.socialIcons]]
+    name = "website"
+    url = "https://idlesync.in"
+
+[params.assets]
+  favicon = "/favicon.ico"
+
+[params.cover]
+  hidden = false
+  hiddenInList = false
+  hiddenInSingle = false
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.highlight]
+    style = "dracula"
+    lineNos = false
+    codeFences = true
+    guessSyntax = true
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = "/"
+    weight = 1
+
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags/"
+    weight = 2
+
+  [[menu.main]]
+    identifier = "archives"
+    name = "Archives"
+    url = "/archives/"
+    weight = 3
+
+  [[menu.main]]
+    identifier = "search"
+    name = "Search"
+    url = "/search/"
+    weight = 4
+
+  [[menu.main]]
+    identifier = "idlesync"
+    name = "Hire Me"
+    url = "https://idlesync.in/#contact"
+    weight = 5
